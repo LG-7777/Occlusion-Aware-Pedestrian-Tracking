@@ -1,0 +1,16 @@
+# Downloaded data, model weights and intermediate results
+/data/raw/
+/data/cache/
+*.pt
+*.onnx
+*.zip.part
+
+# Local Python and notebook files
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.DS_Store
+Thumbs.db
